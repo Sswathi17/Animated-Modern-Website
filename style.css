@@ -1,0 +1,227 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    height: 100vh;
+    width: 100%;
+    background-image: url("images/background.png");
+    background-position: center;
+    background-size: cover;
+    padding-left: 5%;
+    padding-right: 5%;
+    position: relative;
+}
+
+/* NAVBAR */
+.navbar{
+    width: 100%;
+    height: 15vh;
+    display: flex;
+    align-items: center;
+}
+
+.logo{
+    width: 160px;
+    cursor: pointer;
+}
+
+.cart{
+    width: 40px;
+    cursor: pointer;
+}
+
+.nav{
+    flex: 1;
+    text-align: right;
+}
+
+.nav ul li{
+    display: inline-block;
+    list-style: none;
+    margin: 0 20px;
+}
+
+.nav ul li a{
+    text-decoration: none;
+    color: #333;
+}
+
+/* CONTENT */
+.content{
+    margin-left: 10%;
+    margin-top: 10%;
+}
+
+.content h1{
+    font-size: 60px;
+    font-weight: 100;
+    margin-top: 24px;
+    margin-bottom: 15px;
+    color: #232d60;
+}
+
+.content p{
+    font-size: 20px;
+    color: #6a7199;
+}
+
+.content .btn{
+    display: inline-block;
+    background: linear-gradient(45deg, #87adfe, #ff77cd);
+    border-radius: 6px;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: #fff;
+    box-shadow: 3px 8px 22px rgba(94,28,68,0.15);
+}
+
+/* ARROWS */
+.arrow-icons{
+    margin-top: 40px;
+}
+
+.arrow-icons img{
+    width: 40px;
+    margin-right: 25px;
+}
+
+/* FEATURE IMAGE */
+.feature-img{
+    height: 90%;
+    position: absolute;
+    bottom: 0;
+    right: 160px;
+}
+
+/* SOCIAL LINKS */
+.social-links{
+    transform: rotate(-90deg);
+    position: absolute;
+    left: -80px;
+    bottom: 180px;
+}
+
+.social-links a{
+    text-decoration: none;
+    color: #6a7199;
+    padding-right: 20px;
+    font-size: 14px;
+}
+/* ================= ANIMATIONS ================= */
+
+/* Navbar slide down */
+.navbar{
+    animation: slideDown 1s ease forwards;
+}
+
+@keyframes slideDown {
+    from{
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Content fade + slide */
+.content{
+    animation: fadeSlide 1.2s ease forwards;
+}
+
+@keyframes fadeSlide {
+    from{
+        opacity: 0;
+        transform: translateX(-80px);
+    }
+    to{
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Button hover animation */
+.content .btn{
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.content .btn:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* Feature image floating */
+.feature-img{
+    animation: floatImage 3s ease-in-out infinite;
+}
+
+@keyframes floatImage {
+    0%{
+        transform: translateY(0);
+    }
+    50%{
+        transform: translateY(-20px);
+    }
+    100%{
+        transform: translateY(0);
+    }
+}
+
+/* Arrow bounce */
+.arrow-icons img{
+    animation: bounce 1.5s infinite;
+}
+
+.arrow-icons img:nth-child(2){
+    animation-delay: 0.3s;
+}
+
+@keyframes bounce {
+    0%{
+        transform: translateX(0);
+    }
+    50%{
+        transform: translateX(10px);
+    }
+    100%{
+        transform: translateX(0);
+    }
+}
+
+/* Social links fade in */
+.social-links{
+    animation: fadeIn 2s ease forwards;
+}
+
+@keyframes fadeIn {
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
+
+/* Navbar link hover underline */
+.nav ul li a{
+    position: relative;
+}
+
+.nav ul li a::after{
+    content: "";
+    width: 0;
+    height: 2px;
+    background: #ff77cd;
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+.nav ul li a:hover::after{
+    width: 100%;
+}
