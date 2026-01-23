@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Modern Website</title>
     <link rel="icon" type="image/png" href="images/logo.png">
+    <img src="images/next-arrow.png" class="menu-icon" onclick="toggleMenu()">
 
     <link rel="stylesheet" href="style.css">
 </head>
@@ -53,4 +54,16 @@
 </div>
 
 </body>
+<script>
+    let nav = document.querySelector(".nav");
+
+    function toggleMenu(){
+        if(nav.style.maxHeight === "0px" || nav.style.maxHeight === ""){
+            nav.style.maxHeight = "300px";
+        } else {
+            nav.style.maxHeight = "0px";
+        }
+    }
+</script>
+
 </html>

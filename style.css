@@ -225,3 +225,65 @@
 .nav ul li a:hover::after{
     width: 100%;
 }
+
+/* ================= MOBILE VIEW ================= */
+.menu-icon{
+    width: 30px;
+    cursor: pointer;
+    display: none;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px){
+
+    .navbar{
+        justify-content: space-between;
+    }
+
+    .menu-icon{
+        display: block;
+    }
+
+    .nav{
+        position: absolute;
+        top: 15vh;
+        right: 0;
+        width: 100%;
+        background: #fff;
+        text-align: center;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.5s ease;
+        z-index: 100;
+    }
+
+    .nav ul li{
+        display: block;
+        margin: 20px 0;
+    }
+
+    /* CONTENT */
+    .content{
+        margin-left: 0;
+        margin-top: 20%;
+        text-align: center;
+    }
+
+    .content h1{
+        font-size: 38px;
+    }
+
+    .feature-img{
+        position: static;
+        width: 90%;
+        height: auto;
+        display: block;
+        margin: 40px auto 0;
+        animation: none;
+    }
+
+    .social-links{
+        display: none;
+    }
+}
+
